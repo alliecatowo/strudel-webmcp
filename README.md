@@ -1,5 +1,7 @@
 # Strudel WebMCP
 
+[![CI](https://github.com/alliecatowo/strudel-webmcp/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/strudel-webmcp/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+
 > Live-code together.
 
 <p align="center">
